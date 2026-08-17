@@ -13,7 +13,10 @@ Branch: `main` — pushes auto-deploy via GitHub Pages
 - Pico CSS CDN link: `https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css`
 
 ## Key settings that were required
-- Repo must be **Public** (GitHub Pages is free for public repos only)
+- Repo must be **Public** on the Free plan — Pages is public-repos-only there.
+  GitHub Pro and above can publish Pages from a private repo; the published
+  site is still publicly reachable either way. Restricting who can view the
+  site itself is an Enterprise Cloud feature.
 - **Settings → Pages → Source** must be set to `main` branch
 - First deploy can take 5–10 minutes
 
