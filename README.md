@@ -6,7 +6,7 @@ A single `index.html` (Pico CSS from a CDN, no build step). Pushing to `main` up
 
 ## Projects listed on the page
 
-- [AstroTonight](https://mikep63.github.io/astrotonight-web/)
+- [DeepSky Tonight](https://mikep63.github.io/astrotonight-web/)
 - [Worldpane](https://mikep63.github.io/worldpane/)
 - [DXDial](https://mikep63.github.io/dxdial/)
 - [Baseball Games](https://mikep63.github.io/baseball-games/)
