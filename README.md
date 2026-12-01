@@ -16,3 +16,26 @@ A single `index.html` (Pico CSS from a CDN, no build step). Pushing to `main` up
 - [Word5](https://mikep63.github.io/word5/)
 - [Connect 4](https://mikep63.github.io/conn4/)
 - [WK1 Converter](https://mikep63.github.io/wk1-converter/)
+
+
+## Forwarding pages for moved sites (2026-12)
+
+Three sites moved from GitHub Pages to Cloudflare Pages on jmpar.com, their
+repositories made private. Their old addresses are served from here:
+
+| Old address | New address |
+|---|---|
+| /astrotonight-web/ | https://deepsky.jmpar.com/ |
+| /baseball-records/ | https://baseball.jmpar.com/ |
+| /dxdial/ | https://dxdial.jmpar.com/ |
+
+`forward.js` carries each reader's saved data (logbook, favorites, settings),
+which a browser keeps per address, across to the new address in the link, and
+keeps the rest of the old link. Each folder's `sw.js` replaces the old offline
+worker and deletes its stale copy. `404.html` forwards other old links to the
+moved sites and shows "Page not found" for anything else. The home page's
+cards point at the new addresses.
+
+The other project sites (wk1-converter, worldpane, baseball-games, top5,
+word5, conn4) are untouched: each repository serves its own path and takes
+precedence over this one.
